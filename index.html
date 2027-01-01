@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 송쌤과학 가상실험실 · 마찰한 두 물체에 작용하는 힘 관찰하기 · v10 (2026-10-03)
+<!-- 송쌤과학 가상실험실 · 마찰한 두 물체에 작용하는 힘 관찰하기 · v10.01 (2027-01-02)
      v9 → v10 : 탐구 질문 모범 답안 간결화(질문·힌트·순서는 그대로),
                 학습 리포트 파일명을 주제_학번_이름_YYYY-MM-DD로(예: 마찰한두물체에작용하는힘_20315_김민수_2026-10-03.pdf)
      v8 → v9 : 맨손(검지) 손톱 제거 — 주먹이 엄지쪽 옆모습인데 손톱을 정면 타원으로 그려 손가락이 90° 비틀린 듯 보이던 것을
@@ -22,7 +22,7 @@
 <meta property="og:title" content="송쌤과학 가상실험실 | 마찰한 두 물체에 작용하는 힘 관찰하기">
 <meta property="og:description" content="중학교 과학 [9과14-01] 침핀 받침대 위에서 도는 빨대로 마찰한 두 물체 사이의 전기력을 관찰하고, 전자의 이동과 대전열로 설명하는 가상실험실">
 <meta property="og:type" content="website">
-<meta name="version" content="v10 (2026-10-03)">
+<meta name="version" content="v10.01 (2027-01-02)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='22' y='46' width='20' height='13' rx='2' fill='%238C5A30'/%3E%3Cpath d='M32 47V27M9 27h46' stroke='%23E0A03A' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='23' r='5' fill='%232E6FD0'/%3E%3C/svg%3E">
 <!-- 서체 : Pretendard Variable 공식 배포(orioncactus/pretendard · 고정 버전)의 dynamic subset.
      받지 못해도 --font-ui의 시스템 한글 서체로 그대로 동작한다 (§6.2 · §14) -->
@@ -1586,7 +1586,7 @@ function kill(key){
 }
 
 /* ---------- 1. 저장 : 기기 설정 / 학습 기록 분리 (§11) ---------- */
-const APP_VERSION='v10', APP_DATE='2026-10-03';   /* 파일 머리의 주석·meta와 같이 올린다 */
+const APP_VERSION='v10.01', APP_DATE='2027-01-02';   /* 파일 머리의 주석·meta와 같이 올린다 */
 const PFX='ssv-fric-';
 const LS={
   carry:false, sid:'',
@@ -4751,7 +4751,7 @@ function buildPrint(opt){
     }
     h+='</div>';
   }
-  h+='<div class="pfoot">🧪 송쌤과학 (Song Ssaem Science) · ⓒ 2026 송세호 | 아주중학교<br>'+
+  h+='<div class="pfoot">🧪 송쌤과학 (Song Ssaem Science) · ⓒ 2026 송세호<br>'+
      '📺 YouTube: @songsamscience  📷 Instagram: @songsamscience<br>'+
      '⚠ 무단 복제·상업적 이용 금지 · 가상실험실 '+APP_VERSION+' ('+APP_DATE+')</div>';
   $('#printview').innerHTML=h;
@@ -5000,7 +5000,7 @@ function openHelp(){
     '</ul>'+
     '<div style="margin-top:14px"><button class="btn ghost" id="wipeAll" style="color:var(--bad)">모든 데이터 초기화</button></div>'+
     '<h3>만든 곳</h3>'+
-    '<ul><li>🧪 송쌤과학 (Song Ssaem Science) · ⓒ 2026 송세호 | 아주중학교<br>'+
+    '<ul><li>🧪 송쌤과학 (Song Ssaem Science) · ⓒ 2026 송세호<br>'+
       '⚠ 무단 복제·상업적 이용 금지<br><span class="ver">가상실험실 버전 '+APP_VERSION+' · '+APP_DATE+'</span></li></ul>'+
     CH_LINKS+
   '</div>';
